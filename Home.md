@@ -1,4 +1,4 @@
-# Network Flow TUI
+# Text Loom's Network Flow TUI
 
 A terminal user interface for creating and managing node networks with parameter controls and global variables.
 
