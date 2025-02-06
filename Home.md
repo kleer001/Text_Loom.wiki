@@ -7,8 +7,8 @@ A terminal user interface for creating and managing node networks with parameter
 
 ### Primary Workspace
 - **[Node Network](#node-network)** - Central workspace for creating and connecting nodes. Displays [node](https://github.com/kleer001/Text_Loom/wiki/Nodes,-nodes,-nodes) states, connections, and hierarchies using visual indicators.
-- **[Parameters](#parameters)** - Right panel showing properties of selected nodes. Updates dynamically as different nodes are selected.
-- **[Globals](#globals)** - System-wide variables accessible across the network. Shares space with Parameters panel.
+- **[Parameters](#parameters)** - Right panel showing properties of selected nodes.
+- **[Globals](#globals)** - Right Top panel. System-wide variables accessible across the network.
 
 ### Execution and Output
 - **[Status Indicators](#status-indicators)** - Visual symbols (◆,◇,▪,▫) showing node states throughout the processing lifecycle.
