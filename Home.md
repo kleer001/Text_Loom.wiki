@@ -6,7 +6,7 @@ A terminal user interface for creating and managing node networks with parameter
 ## Core Components
 
 ### Primary Workspace
-- **[Node Network](#node-network)** - Central workspace for creating and connecting nodes. Displays node states, connections, and hierarchies using visual indicators.
+- **[Node Network](#node-network)** - Central workspace for creating and connecting nodes. Displays [node](https://github.com/kleer001/Text_Loom/wiki/Nodes,-nodes,-nodes) states, connections, and hierarchies using visual indicators.
 - **[Parameters](#parameters)** - Right panel showing properties of selected nodes. Updates dynamically as different nodes are selected.
 - **[Globals](#globals)** - System-wide variables accessible across the network. Shares space with Parameters panel.
 
@@ -23,9 +23,9 @@ A terminal user interface for creating and managing node networks with parameter
 ## Node Network
 
 ### Navigation
-- Use ↑/↓ to move between nodes
-- Press Enter to select a node
-- Press Space to expand/collapse node (future functionality)
+- Use ↑/↓ to move between [nodes](https://github.com/kleer001/Text_Loom/wiki/Nodes,-nodes,-nodes)
+- Press Enter to select a [node](https://github.com/kleer001/Text_Loom/wiki/Nodes,-nodes,-nodes)
+- Press Space to expand/collapse [node](https://github.com/kleer001/Text_Loom/wiki/Nodes,-nodes,-nodes) (future functionality)
 
 ### Node Management
 - Press 'a' to add a new node
@@ -44,7 +44,7 @@ Press 'x' to delete a connection. After pressing 'x', select the source node of 
 ### Node States
 Press shift-c to cook (evaluate) a node. Node states are indicated by symbols:
 - ◆ Cooked - Node has been evaluated
-- ◇ Cooking - Node is currently evaluating
+- ⠿ Cooking - Node is currently evaluating
 - ▪ Uncooked - Node needs evaluation
 - ▫ Unchanged - Node state hasn't changed
 
