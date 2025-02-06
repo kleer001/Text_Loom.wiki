@@ -1,6 +1,6 @@
-# Text Loom
+# Text Loom 📝🧵
 
-A terminal user interface for creating and managing node networks with parameter controls and global variables. Text Loom (📝🧵) provides a powerful environment for building and manipulating node-based workflows through a text interface.
+A terminal user interface for creating and managing node networks with parameter controls and global variables. Text Loom provides a powerful environment for building and manipulating node-based workflows through a text interface.
 
 
 ## Core Components
