@@ -1,39 +1,62 @@
-# Node Reference Guide 🌟
+# Text Loom Node Reference 🧵
 
-A comprehensive guide to all available nodes in the text processing workspace. Each node provides specific functionality for text manipulation, file handling, and workflow control.
+A comprehensive guide to Text Loom's node system for text processing and manipulation.
 
 ## Core Processing Nodes
 
-### [Query-Node](#Query-Node) 🤖
-LLM integration for text generation and processing. Perfect for sophisticated text operations and AI-assisted content generation.
+### [Query Node](https://github.com/kleer001/Text_Loom/wiki/Query-Node) 🤖
+Interfaces with Large Language Models (LLMs) for advanced text generation and processing.
 
-### [Text-Node](#Text-Node) ✏️
-Text manipulation with support for both plain text and list operations. Handles string appending, prepending, and advanced list syntax.
+### [Null Node](https://github.com/kleer001/Text_Loom/wiki/Null-Node) ⚪
+Simple pass-through node for routing data without modification.
 
-### [Section-Node](#Section-Node) ✂️
-Pattern-based text sectioning using wildcards, regex, or shortcut patterns. Ideal for parsing structured text like scripts or logs.
+### [Looper Node](https://github.com/kleer001/Text_Loom/wiki/Looper-Node) 🔄
+Enables iterative processing with configurable loop behavior and feedback mechanisms.
 
-### [Split-Node](#Split-Node) 🔀
-Advanced list splitting with support for both index-based and random selection. Perfect for data sampling and list manipulation.
+## File Operations
 
-### [Make-List-Node](#Make-List-Node) 📝
-Intelligent list parsing from text, supporting various numbering formats. Great for converting structured text into processable lists.
+### [File In Node](https://github.com/kleer001/Text_Loom/wiki/FileIn-Node) 📥
+Reads and parses text files or input strings into lists with smart file monitoring.
 
-### [Merge-Node](#Merge-Node) 🔄
-Combines multiple string lists with optional formatting and indexing. Essential for consolidating multiple text streams.
+### [File Out Node](https://github.com/kleer001/Text_Loom/wiki/FileOut-Node) 📤
+Writes content to text files with intelligent caching and formatting options.
 
-## Data Flow Nodes
+## Text Manipulation
 
-### [Null-Node](#Null-Node) ⚪
-Simple pass-through node for routing data without modification. Useful for organizing complex node graphs.
+### [Text Node](https://github.com/kleer001/Text_Loom/wiki/Text-Node) ✏️
+Manipulates text strings with advanced list support and flexible formatting options.
 
-### [Looper-Node](#Looper-Node) 🔁
-Powerful iterative processing with multiple operation modes. Essential for batch processing and recursive operations.
+### [Split Node](https://github.com/kleer001/Text_Loom/wiki/Split-Node) ✂️
+Divides input based on list selection or random sampling with powerful expression support.
 
-## File Operation Nodes
+### [Section Node](https://github.com/kleer001/Text_Loom/wiki/Section-Node) 📑
+Sections text based on prefix matching patterns with support for wildcards, regex, and shortcuts.
 
-### [FileIn-Node](#FileIn-Node) 📥
-File reading with smart caching and list parsing capabilities. Handles various text formats and maintains file monitoring.
+### [Make List Node](https://github.com/kleer001/Text_Loom/wiki/MakeList-Node) 📝
+Parses numbered lists from text with support for multiple numbering formats.
 
-### [FileOut-Node](#FileOut-Node) 📤
-Efficient file writing with hash-based change detection. Supports both formatted and raw list output modes.
+### [Merge Node](https://github.com/kleer001/Text_Loom/wiki/Merge-Node) 🔗
+Combines multiple input string lists with optional formatting and indexing.
+
+## Common Node Combinations
+
+### Text Processing Pipeline
+[File In Node](https://github.com/kleer001/Text_Loom/wiki/FileIn-Node) → [Section Node](https://github.com/kleer001/Text_Loom/wiki/Section-Node) → [Query Node](https://github.com/kleer001/Text_Loom/wiki/Query-Node) → [File Out Node](https://github.com/kleer001/Text_Loom/wiki/FileOut-Node)
+* Read text file
+* Section content by pattern
+* Process with LLM
+* Save results
+
+### List Processing Chain
+[Make List Node](https://github.com/kleer001/Text_Loom/wiki/MakeList-Node) → [Split Node](https://github.com/kleer001/Text_Loom/wiki/Split-Node) → [Text Node](https://github.com/kleer001/Text_Loom/wiki/Text-Node) → [Merge Node](https://github.com/kleer001/Text_Loom/wiki/Merge-Node)
+* Parse numbered list
+* Split into sections
+* Modify text
+* Recombine results
+
+### Iterative Processing
+[File In Node](https://github.com/kleer001/Text_Loom/wiki/FileIn-Node) → [Looper Node](https://github.com/kleer001/Text_Loom/wiki/Looper-Node) → [Query Node](https://github.com/kleer001/Text_Loom/wiki/Query-Node) → [File Out Node](https://github.com/kleer001/Text_Loom/wiki/FileOut-Node)
+* Load content
+* Process iteratively
+* Generate responses
+* Save results
