@@ -1,7 +1,5 @@
 # Text Loom Node Reference 🧵
 
-A comprehensive guide to Text Loom's node system for text processing and manipulation.
-
 ## Text Manipulation
 
 ### ✏️ [Text Node](https://github.com/kleer001/Text_Loom/wiki/Text-Node) 
