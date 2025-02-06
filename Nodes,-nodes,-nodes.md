@@ -1,76 +1,39 @@
+# Node Reference Guide 🌟
+
+A comprehensive guide to all available nodes in the text processing workspace. Each node provides specific functionality for text manipulation, file handling, and workflow control.
+
 ## Core Processing Nodes
 
-### 🤖 Query Node
-Language model integration for text generation and processing. Connects your node graph to local LLM installations for advanced text operations.
-[Details](QueryNode.md)
+### [Query-Node](#Query-Node) 🤖
+LLM integration for text generation and processing. Perfect for sophisticated text operations and AI-assisted content generation.
 
-### ⭕ Null Node
-Simple pass-through node for routing data without modification.
-[Details](NullNode.md)
+### [Text-Node](#Text-Node) ✏️
+Text manipulation with support for both plain text and list operations. Handles string appending, prepending, and advanced list syntax.
 
-### 🔄 Looper Node
-Powerful iterative processing node supporting various loop modes and feedback operations.
-[Details](LooperNode.md)
+### [Section-Node](#Section-Node) ✂️
+Pattern-based text sectioning using wildcards, regex, or shortcut patterns. Ideal for parsing structured text like scripts or logs.
 
-## File Operations
+### [Split-Node](#Split-Node) 🔀
+Advanced list splitting with support for both index-based and random selection. Perfect for data sampling and list manipulation.
 
-### 📝 File Out Node
-Smart file writing with content hashing and optional formatting.
-[Details](FileOutNode.md)
+### [Make-List-Node](#Make-List-Node) 📝
+Intelligent list parsing from text, supporting various numbering formats. Great for converting structured text into processable lists.
 
-### 📄 File In Node
-Versatile file reading with automatic change detection and list parsing.
-[Details](FileInNode.md)
+### [Merge-Node](#Merge-Node) 🔄
+Combines multiple string lists with optional formatting and indexing. Essential for consolidating multiple text streams.
 
-## Text Manipulation
+## Data Flow Nodes
 
-### ✏️ Text Node
-Advanced text string manipulation with list syntax support and flexible formatting options.
-[Details](TextNode.md)
+### [Null-Node](#Null-Node) ⚪
+Simple pass-through node for routing data without modification. Useful for organizing complex node graphs.
 
-### ✂️ Split Node
-Sophisticated list splitting using index selection or random sampling.
-[Details](SplitNode.md)
+### [Looper-Node](#Looper-Node) 🔁
+Powerful iterative processing with multiple operation modes. Essential for batch processing and recursive operations.
 
-### 📋 Section Node
-Pattern-based text sectioning with support for wildcards, regex, and predefined patterns.
-[Details](SectionNode.md)
+## File Operation Nodes
 
-### 🔀 Merge Node
-Combines multiple input lists with optional formatting and indexing.
-[Details](MergeNode.md)
+### [FileIn-Node](#FileIn-Node) 📥
+File reading with smart caching and list parsing capabilities. Handles various text formats and maintains file monitoring.
 
-## Quick Start Guide
-
-1. Input: Start with `File In` or `Text` nodes to get your content into the system
-2. Process: Use specialized nodes like `Split`, `Section`, or `Query` to manipulate your text
-3. Loop: Add `Looper` nodes for iterative processing when needed
-4. Output: Finish with `File Out` nodes to save your results
-
-## Common Workflows
-
-### Text Processing Pipeline
-```mermaid
-graph LR
-    A[File In] --> B[Text]
-    B --> C[Section]
-    C --> D[File Out]
-```
-
-### Iterative Processing
-```mermaid
-graph LR
-    A[File In] --> B[Looper]
-    B --> C[Query]
-    C --> D[Text]
-    D --> E[File Out]
-```
-
-### Advanced Sorting
-```mermaid
-graph LR
-    A[File In] --> B[Split]
-    B --> C[Section]
-    C --> D[Merge]
-    D --> E[File Out]
-```
+### [FileOut-Node](#FileOut-Node) 📤
+Efficient file writing with hash-based change detection. Supports both formatted and raw list output modes.
