@@ -1,5 +1,3 @@
-# Understanding $$ Variables and Patterns
-
 The `Parm` class implements a pattern-matching system that allows for dynamic variable substitution and evaluation. The system is built around several specialized patterns that use `$` and `$$` prefixes to indicate different types of variable access and operations.
 
 ## Pattern Types
